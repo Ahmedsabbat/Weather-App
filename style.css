@@ -1,0 +1,70 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+#head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    color: blueviolet;
+    font-size: 40px;
+}
+
+#main {
+    display: flex;
+    justify-content: center;
+    
+}
+
+#input {
+    width: 250px;
+    height: 40px;
+}
+#resultbtn {
+    background-color: blueviolet;
+    color: aliceblue;
+    width: 70px;
+    border-color: blueviolet;
+}
+#resultbtn:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+#weatherResult {
+    max-width: 320px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid gray;
+}
+
+
+@media (max-width: 320px) {
+    #head {
+        font-size: 30px;
+    }
+    #input {
+        width: 100%;
+        max-width: 250px;
+    }
+    #main {
+        flex-direction: column;
+        align-items: center;
+    }
+    #resultbtn {
+        margin-top: 10px;
+        width: 100px;
+        max-width: 250px;
+    }
+    #weatherResult {
+        width: 100%;
+        max-width: 250px;
+        font-size: 20px;
+        padding: 10px;
+    }
+}
