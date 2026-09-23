@@ -1,0 +1,22 @@
+# Weather App
+
+A responsive weather app built with JavaScript and the Open-Meteo API.
+
+## Features
+
+* Search weather by city name
+* Shows temperature
+* Shows wind speed
+* Shows weather condition
+* Handles empty and invalid city names
+* Responsive design
+
+## Technologies
+
+* HTML
+* CSS
+* JavaScript
+* Open-Meteo API
+
+
+* Git & GitHub
