@@ -20,6 +20,6 @@ A responsive weather app built with JavaScript and the Open-Meteo API.
 
 ## Preview
 
-![Weather App Preview](weather-app-preview.jpeg)
+![Weather App Preview](weather-app-preview.jpeg.jpeg)
 
 * Git & GitHub
