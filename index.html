@@ -14,12 +14,13 @@
             <h1 id="head">Weather Forecast</h1>
         </header>
         <section id="main">
-            <input type="text" id="input" placeholder="Enter City Name">
-            <button id="resultbtn">Search</button>
+            <input type="text" id="input" placeholder="Enter City Name" aria-label="Enter city name">
+            <button type="button" id="resultbtn">Search</button>
         </section>
+        <div id="citySuggestions"></div>
     </div>
     <div>
-        <section id="weatherResult"></section>
+        <section id="weatherResult" aria-live="polite"></section>
     </div>
 
 
