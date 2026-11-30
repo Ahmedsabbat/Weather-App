@@ -22,4 +22,7 @@ A responsive weather app built with JavaScript and the Open-Meteo API.
 
 ![Weather App Preview](weather-app-preview.jpeg.jpeg)
 
+### Live Demo
+[Click Here to View Live Demo](https://weather-app-qxhr.netlify.app)
+
 * Git & GitHub
